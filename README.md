@@ -1,41 +1,48 @@
-# QuanLyDiem_Python
+# BÀI THỰC HÀNH UBUNTU
 
-Ứng dụng dòng lệnh bằng Python đọc dữ liệu điểm học tập (môn Python và CSDL) từ tệp CSV, tính điểm trung bình, xếp loại học lực, tìm sinh viên có điểm trung bình cao nhất và xuất báo cáo tổng hợp.
+## Thông tin sinh viên
 
-## Yêu cầu môi trường
+- **Họ và tên:** Trần Việt Hoàng
+- **Mã sinh viên:** 2400149
 
-- Hệ điều hành: Linux / Ubuntu (máy thật, máy ảo hoặc WSL2)
-- Python 3.x
-- Git
-
-## Cấu trúc thư mục dự án
+## Cấu trúc thư mục
 
 ```text
-QuanLyDiem_Python/
-├── data/
-│   └── sinhvien.csv
-├── src/
-│   └── main.py
-├── tests/
-│   └── test_main.py
-├── result/
-│   └── baocao.txt
-├── .gitignore
-├── LICENSE
-└── README.md
+QuanLyDiem_2400149_TranVietHoang
+├── Linux
+│   ├── baiso1
+│   │   └── baocao.csv
+│   └── baiso2
+│       ├── baocao1.csv
+│       ├── baocao2.csv
+│       ├── tonghop.csv
+│       └── hang.csv
+└── laptrinh
+    ├── python
+    │   └── nguyento.py
+    └── shell
+        └── dem.sh
 ```
+## Nội dung thực hành
 
-## Hướng dẫn chạy chương trình và kiểm thử
+### 1. Linux
 
-Chạy kiểm thử đơn vị:
+- Tạo cấu trúc thư mục.
+- Thực hành thao tác với tệp CSV.
+- Sử dụng các lệnh `cat`, `tail`, `cut` để xử lý dữ liệu.
 
-```bash
-python3 -m unittest discover -s tests
+### 2. Shell
 
-## Thông tin tác giả
+- Nhập từ cần tìm.
+- Đếm số lần xuất hiện của từ trong tệp `tonghop.csv`.
 
-- Họ tên: Trần Việt Hoàng
-- Mã sinh viên: 2400149
-- Lớp: CNTT 4818
-- Học phần: Linux và Lập trình mã nguồn mở
-- GitHub: HoangTran22-sub
+### 3. Python
+
+- Nhập một số nguyên.
+- Kiểm tra số nguyên tố.
+
+## Công cụ sử dụng
+
+- Ubuntu Linux
+- Bash Shell
+- Python 3
